@@ -1,4 +1,4 @@
-#can't build /master
+# can't build /master
 ```
 debian@beaglebone:~/cc1100$ rake
 mkdir -p obj
