@@ -1,6 +1,6 @@
-can't build /master
+#can't build /master
 ```
-debian@beaglebone:~/GITprojects/Github/cc1100$ rake
+debian@beaglebone:~/cc1100$ rake
 mkdir -p obj
 Compiling CC1100-CC2500.c...
 Compiling TI_CC_spi.c...
